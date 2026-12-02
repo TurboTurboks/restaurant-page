@@ -1,0 +1,36 @@
+/* src/styles.css */
+@font-face {
+  font-family: 'Peralta-Regular';
+  src: url('./Peralta-Regular.ttf') format('truetype');
+}
+
+body {
+  background-color: #E8A33D;
+  font-family: 'Peralta-Regular', 'Courier New', Courier, monospace;
+
+}
+
+#content{
+    height: 200px;
+    background-color: #14213D;
+}
+
+nav{
+display: flex;
+justify-content: center;
+gap: 20px;
+padding: 20px;
+}
+
+button{
+    font-family: 'Peralta-Regular';
+    border: #14213D 1px solid;
+    border-radius: 20px;
+    width: 150px;
+    height: 60px;
+    align-content: center;
+    background-color: #14213D;
+    color: #FFF4DC;
+    font-size: large;
+    font-weight:  bold;
+}
