@@ -1,28 +1,50 @@
 /* src/styles.css */
 @font-face {
-  font-family: 'Peralta-Regular';
-  src: url('./Peralta-Regular.ttf') format('truetype');
+    font-family: 'Peralta-Regular';
+    src: url('./Peralta-Regular.ttf') format('truetype');
 }
 
 body {
-  background-color: #E8A33D;
-  font-family: 'Peralta-Regular', 'Courier New', Courier, monospace;
-
+    background-color: #E8A33D;
+    font-family: 'Peralta-Regular', 'Courier New', Courier, monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
-#content{
-    height: 200px;
+#content {
+    width: 1000px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     background-color: #14213D;
 }
 
-nav{
-display: flex;
-justify-content: center;
-gap: 20px;
-padding: 20px;
+
+h1{
+    color: #FFF4DC;
+    margin-bottom: 0px;
+}
+p{
+    font-family: 'Peralta-Regular';
+    padding: 0px 50px;
+    color: #FFF4DC;
+    font-size: large;
+    margin: 40px;
+}
+img {
+    padding: 30px;
+    width: 800px;
 }
 
-button{
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+button {
     font-family: 'Peralta-Regular';
     border: #14213D 1px solid;
     border-radius: 20px;
@@ -32,5 +54,5 @@ button{
     background-color: #14213D;
     color: #FFF4DC;
     font-size: large;
-    font-weight:  bold;
+    font-weight: bold;
 }
