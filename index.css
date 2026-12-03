@@ -1,0 +1,91 @@
+/*!****************************!*\
+  !*** css ./src/styles.css ***!
+  \****************************/
+/* src/styles.css */
+@font-face {
+    font-family: 'Peralta-Regular';
+    src: url(766e92ce72661b179572.ttf) format('truetype');
+}
+
+body {
+    background-color: #E8A33D;
+    font-family: 'Peralta-Regular', 'Courier New', Courier, monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#content {
+    width: 1000px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #14213D;
+}
+
+.food {
+    width: 300px;
+    border: 2px solid #E8A33D;
+    padding: 0px;
+}
+
+#menuGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#menuGrid>div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 50px;
+    padding: 30px;
+    border: 2px solid #E8A33D;
+}
+
+h1 {
+    color: #FFF4DC;
+    margin-bottom: 0px;
+}
+
+h2 {
+    color: #FFF4DC;
+    margin-bottom: 0px;
+}
+
+p {
+    font-family: 'Peralta-Regular';
+    padding: 0px;
+    color: #FFF4DC;
+    font-size: large;
+    margin-bottom: 40px;
+}
+
+#homeparagraph {
+    padding: 0px 40px;
+}
+
+img {
+    padding: 30px;
+    width: 800px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+button {
+    font-family: 'Peralta-Regular';
+    border: #14213D 1px solid;
+    border-radius: 20px;
+    width: 150px;
+    height: 60px;
+    align-content: center;
+    background-color: #14213D;
+    color: #FFF4DC;
+    font-size: large;
+    font-weight: bold;
+}
