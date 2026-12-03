@@ -20,17 +20,18 @@ body {
     background-color: #14213D;
 }
 
-.food{
+.food {
     width: 300px;
     border: 2px solid #E8A33D;
     padding: 0px;
 }
 
-#menuGrid{
+#menuGrid {
     display: grid;
     grid-template-columns: 1fr 1fr;
 }
-#menuGrid > div{
+
+#menuGrid>div {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -39,25 +40,28 @@ body {
     border: 2px solid #E8A33D;
 }
 
-h1{
+h1 {
     color: #FFF4DC;
     margin-bottom: 0px;
 }
-h2{
+
+h2 {
     color: #FFF4DC;
     margin-bottom: 0px;
 }
-p{
+
+p {
     font-family: 'Peralta-Regular';
     padding: 0px;
     color: #FFF4DC;
     font-size: large;
-    margin: 40px;
+    margin-bottom: 40px;
 }
 
-#homeparagraph{
-padding: 0px 40px;
+#homeparagraph {
+    padding: 0px 40px;
 }
+
 img {
     padding: 30px;
     width: 800px;

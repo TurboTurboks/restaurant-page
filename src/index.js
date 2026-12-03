@@ -1,5 +1,7 @@
 import home from "./home.js";
 import menu from "./menu.js"
+import contact from "./contact.js"
+
 
 import "./styles.css";
 
@@ -19,6 +21,10 @@ buttons.forEach((button) => {
         if (button.id == "home") {
             content.innerHTML = "";
             home();
+        }
+        if (button.id == "contact") {
+            content.innerHTML = "";
+            contact();
         }
     })
 });
